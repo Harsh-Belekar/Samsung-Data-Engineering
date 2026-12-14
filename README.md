@@ -1,6 +1,6 @@
 # 🏢 Samsung — Data Engineering Project
 
-![Project Banner](samsung-data-engineering.svg)
+![Project Banner](Samsung-Data-Engineering.svg)
 
 ### End-to-End Data Engineering Project using Medallion Architecture 
 
